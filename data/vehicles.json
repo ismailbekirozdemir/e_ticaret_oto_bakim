@@ -1,0 +1,320 @@
+[
+  {
+    "id": "renault",
+    "name": "Renault",
+    "slug": "renault",
+    "isPopular": true,
+    "models": [
+      {
+        "id": "megane-4",
+        "name": "Megane IV",
+        "slug": "megane-4",
+        "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+        "engines": [
+          {
+            "id": "ren-meg4-15dci",
+            "name": "1.5 dCi (110 HP)",
+            "fuelType": "diesel",
+            "powerHp": 110,
+            "engineCode": "K9K 656 / 657",
+            "oilCapacity": "4.8 Litre",
+            "oilViscosity": "5W-30 RN0720",
+            "compatibleYears": [2016, 2017, 2018, 2019, 2020]
+          },
+          {
+            "id": "ren-meg4-15bldci",
+            "name": "1.5 Blue dCi (115 HP)",
+            "fuelType": "diesel",
+            "powerHp": 115,
+            "engineCode": "K9K 872",
+            "oilCapacity": "4.8 Litre",
+            "oilViscosity": "5W-30 RN17",
+            "compatibleYears": [2019, 2020, 2021, 2022, 2023, 2024]
+          },
+          {
+            "id": "ren-meg4-13tce",
+            "name": "1.3 TCe GPF (140 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 140,
+            "engineCode": "H5Ht",
+            "oilCapacity": "5.5 Litre",
+            "oilViscosity": "5W-30 RN17",
+            "compatibleYears": [2018, 2019, 2020, 2021, 2022, 2023, 2024]
+          },
+          {
+            "id": "ren-meg4-16",
+            "name": "1.6 16V (115 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 115,
+            "engineCode": "H4M",
+            "oilCapacity": "4.3 Litre",
+            "oilViscosity": "5W-40 RN0700",
+            "compatibleYears": [2016, 2017, 2018, 2019]
+          }
+        ]
+      },
+      {
+        "id": "clio-5",
+        "name": "Clio V",
+        "slug": "clio-5",
+        "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025],
+        "engines": [
+          {
+            "id": "ren-clio5-10tce",
+            "name": "1.0 TCe (90 / 100 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 100,
+            "engineCode": "H4Dt",
+            "oilCapacity": "4.1 Litre",
+            "oilViscosity": "5W-30 RN17",
+            "compatibleYears": [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+          },
+          {
+            "id": "ren-clio5-10sce",
+            "name": "1.0 SCe (65 / 72 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 72,
+            "engineCode": "B4D",
+            "oilCapacity": "3.1 Litre",
+            "oilViscosity": "5W-30 RN17",
+            "compatibleYears": [2019, 2020, 2021, 2022, 2023, 2024]
+          },
+          {
+            "id": "ren-clio5-15dci",
+            "name": "1.5 Blue dCi (85 / 115 HP)",
+            "fuelType": "diesel",
+            "powerHp": 115,
+            "engineCode": "K9K 872",
+            "oilCapacity": "4.8 Litre",
+            "oilViscosity": "5W-30 RN17",
+            "compatibleYears": [2019, 2020, 2021, 2022]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "volkswagen",
+    "name": "Volkswagen",
+    "slug": "volkswagen",
+    "isPopular": true,
+    "models": [
+      {
+        "id": "golf-7",
+        "name": "Golf VII",
+        "slug": "golf-7",
+        "years": [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020],
+        "engines": [
+          {
+            "id": "vw-golf7-16tdi-105",
+            "name": "1.6 TDI (105 HP)",
+            "fuelType": "diesel",
+            "powerHp": 105,
+            "engineCode": "CLHA",
+            "oilCapacity": "4.6 Litre",
+            "oilViscosity": "5W-30 504.00/507.00",
+            "compatibleYears": [2012, 2013, 2014, 2015]
+          },
+          {
+            "id": "vw-golf7-16tdi-115",
+            "name": "1.6 TDI (115 HP)",
+            "fuelType": "diesel",
+            "powerHp": 115,
+            "engineCode": "DDYA / CRKB",
+            "oilCapacity": "4.6 Litre",
+            "oilViscosity": "5W-30 504.00/507.00",
+            "compatibleYears": [2015, 2016, 2017, 2018, 2019, 2020]
+          },
+          {
+            "id": "vw-golf7-12tsi",
+            "name": "1.2 TSI (105 / 110 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 110,
+            "engineCode": "CJZA / CYVB",
+            "oilCapacity": "4.0 Litre",
+            "oilViscosity": "5W-30 504.00/507.00",
+            "compatibleYears": [2012, 2013, 2014, 2015, 2016, 2017]
+          },
+          {
+            "id": "vw-golf7-14tsi",
+            "name": "1.4 TSI (125 / 150 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 125,
+            "engineCode": "CZCA / CZEA",
+            "oilCapacity": "4.0 Litre",
+            "oilViscosity": "5W-30 504.00/507.00",
+            "compatibleYears": [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020]
+          },
+          {
+            "id": "vw-golf7-10tsi",
+            "name": "1.0 TSI (110 / 115 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 115,
+            "engineCode": "CHZD / DKRF",
+            "oilCapacity": "4.0 Litre",
+            "oilViscosity": "0W-20 508.00 / 5W-30",
+            "compatibleYears": [2016, 2017, 2018, 2019, 2020]
+          }
+        ]
+      },
+      {
+        "id": "passat-b8",
+        "name": "Passat B8",
+        "slug": "passat-b8",
+        "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023],
+        "engines": [
+          {
+            "id": "vw-pas8-16tdi",
+            "name": "1.6 TDI (120 HP)",
+            "fuelType": "diesel",
+            "powerHp": 120,
+            "engineCode": "DCXA / DCZA",
+            "oilCapacity": "4.6 Litre",
+            "oilViscosity": "5W-30 504.00/507.00",
+            "compatibleYears": [2014, 2015, 2016, 2017, 2018, 2019, 2020]
+          },
+          {
+            "id": "vw-pas8-20tdi",
+            "name": "2.0 TDI (150 / 190 HP)",
+            "fuelType": "diesel",
+            "powerHp": 150,
+            "engineCode": "CRLB / DFCA",
+            "oilCapacity": "4.7 Litre",
+            "oilViscosity": "5W-30 504.00/507.00",
+            "compatibleYears": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]
+          },
+          {
+            "id": "vw-pas8-15tsi",
+            "name": "1.5 TSI ACT (150 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 150,
+            "engineCode": "DADA / DPCA",
+            "oilCapacity": "4.3 Litre",
+            "oilViscosity": "0W-20 508.00/509.00",
+            "compatibleYears": [2018, 2019, 2020, 2021, 2022, 2023]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fiat",
+    "name": "Fiat",
+    "slug": "fiat",
+    "isPopular": true,
+    "models": [
+      {
+        "id": "egea",
+        "name": "Egea (Sedan/HB/Cross)",
+        "slug": "egea",
+        "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+        "engines": [
+          {
+            "id": "fiat-eg-13mj",
+            "name": "1.3 MultiJet II (95 HP)",
+            "fuelType": "diesel",
+            "powerHp": 95,
+            "engineCode": "199B1000 / 46344297",
+            "oilCapacity": "3.2 Litre",
+            "oilViscosity": "5W-30 / 0W-30 Selenia",
+            "compatibleYears": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+          },
+          {
+            "id": "fiat-eg-16mj",
+            "name": "1.6 MultiJet II (120 / 130 HP)",
+            "fuelType": "diesel",
+            "powerHp": 120,
+            "engineCode": "55260384 / 55280444",
+            "oilCapacity": "4.8 Litre",
+            "oilViscosity": "0W-30 / 5W-30 C2",
+            "compatibleYears": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+          },
+          {
+            "id": "fiat-eg-14fire",
+            "name": "1.4 Fire 16V (95 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 95,
+            "engineCode": "843A1000",
+            "oilCapacity": "2.95 Litre",
+            "oilViscosity": "5W-40 C3",
+            "compatibleYears": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+          },
+          {
+            "id": "fiat-eg-10firefly",
+            "name": "1.0 FireFly Turbo (100 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 100,
+            "engineCode": "46344297",
+            "oilCapacity": "3.3 Litre",
+            "oilViscosity": "0W-20",
+            "compatibleYears": [2021, 2022, 2023, 2024, 2025]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ford",
+    "name": "Ford",
+    "slug": "ford",
+    "isPopular": true,
+    "models": [
+      {
+        "id": "focus-3",
+        "name": "Focus III",
+        "slug": "focus-3",
+        "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018],
+        "engines": [
+          {
+            "id": "ford-foc3-16tdci",
+            "name": "1.6 TDCi (95 / 115 HP)",
+            "fuelType": "diesel",
+            "powerHp": 115,
+            "engineCode": "T1DB / T3DA",
+            "oilCapacity": "3.8 Litre",
+            "oilViscosity": "5W-30 WSS-M2C913-C/D",
+            "compatibleYears": [2011, 2012, 2013, 2014]
+          },
+          {
+            "id": "ford-foc3-15tdci",
+            "name": "1.5 TDCi (120 HP)",
+            "fuelType": "diesel",
+            "powerHp": 120,
+            "engineCode": "XXDB / XWDA",
+            "oilCapacity": "3.85 Litre",
+            "oilViscosity": "0W-30 WSS-M2C950-A",
+            "compatibleYears": [2014, 2015, 2016, 2017, 2018]
+          },
+          {
+            "id": "ford-foc3-10eb",
+            "name": "1.0 EcoBoost (100 / 125 HP)",
+            "fuelType": "gasoline",
+            "powerHp": 125,
+            "engineCode": "M1DA / M2DA",
+            "oilCapacity": "4.1 Litre",
+            "oilViscosity": "5W-20 WSS-M2C948-B",
+            "compatibleYears": [2012, 2013, 2014, 2015, 2016, 2017, 2018]
+          }
+        ]
+      },
+      {
+        "id": "courier",
+        "name": "Tourneo Courier",
+        "slug": "courier",
+        "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+        "engines": [
+          {
+            "id": "ford-cou-15tdci-75",
+            "name": "1.5 TDCi (75 / 100 HP)",
+            "fuelType": "diesel",
+            "powerHp": 75,
+            "engineCode": "UGJC / XVCA",
+            "oilCapacity": "3.85 Litre",
+            "oilViscosity": "0W-30 WSS-M2C950-A",
+            "compatibleYears": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+          }
+        ]
+      }
+    ]
+  }
+]

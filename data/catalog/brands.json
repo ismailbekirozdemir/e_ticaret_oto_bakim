@@ -1,0 +1,770 @@
+[
+  {
+    "id": "de4e8260-b429-5502-9b22-ed7bceeacfc5",
+    "name": "Alfa Romeo",
+    "slug": "alfa-romeo",
+    "catalog_name": "ALFA ROMEO",
+    "logo_url": "/images/brands/alfa-romeo.svg",
+    "is_popular": false
+  },
+  {
+    "id": "1da8867e-44a6-5fa6-9f89-9ef8c138f023",
+    "name": "Askam",
+    "slug": "askam",
+    "catalog_name": "ASKAM",
+    "logo_url": "/images/brands/askam.svg",
+    "is_popular": false
+  },
+  {
+    "id": "395489bb-6a0c-5772-a669-a10b15671282",
+    "name": "Aston Martin",
+    "slug": "aston-martin",
+    "catalog_name": "ASTON MARTIN",
+    "logo_url": "/images/brands/aston-martin.svg",
+    "is_popular": false
+  },
+  {
+    "id": "2ca15322-e678-5e10-b93c-bf969e914b54",
+    "name": "Audi",
+    "slug": "audi",
+    "catalog_name": "AUDI",
+    "logo_url": "/images/brands/audi.svg",
+    "is_popular": false
+  },
+  {
+    "id": "a9842afb-f92a-5f32-a0a2-661d95a42f26",
+    "name": "Bellier",
+    "slug": "bellier",
+    "catalog_name": "BELLIER AUTOMOBILES",
+    "logo_url": "/images/brands/bellier.svg",
+    "is_popular": false
+  },
+  {
+    "id": "38f99c24-cc78-584a-a628-e1cb66a7e0c2",
+    "name": "Bentley",
+    "slug": "bentley",
+    "catalog_name": "BENTLEY",
+    "logo_url": "/images/brands/bentley.svg",
+    "is_popular": false
+  },
+  {
+    "id": "093ab5c5-b79f-5e9d-917c-40840bac1a07",
+    "name": "FAW / Besturn",
+    "slug": "faw-besturn",
+    "catalog_name": "BESTURN / FAW",
+    "logo_url": "/images/brands/faw-besturn.svg",
+    "is_popular": false
+  },
+  {
+    "id": "bd7c541f-465a-5595-b99e-14a1267514eb",
+    "name": "BMW",
+    "slug": "bmw",
+    "catalog_name": "BMW",
+    "logo_url": "/images/brands/bmw.svg",
+    "is_popular": true
+  },
+  {
+    "id": "c6aaf296-3ec5-5178-8554-93b6a0b3cc87",
+    "name": "Alpina",
+    "slug": "alpina",
+    "catalog_name": "BMW ALPINA B. BOVENSIEPEN",
+    "logo_url": "/images/brands/alpina.svg",
+    "is_popular": false
+  },
+  {
+    "id": "9434b9d3-7bd0-58a1-a827-da74a840b896",
+    "name": "Bogdan",
+    "slug": "bogdan",
+    "catalog_name": "BOGDAN",
+    "logo_url": "/images/brands/bogdan.svg",
+    "is_popular": false
+  },
+  {
+    "id": "310d4536-fbc2-57df-8b4b-442bea2e4d9b",
+    "name": "Brilliance",
+    "slug": "brilliance",
+    "catalog_name": "BRILLIANCE",
+    "logo_url": "/images/brands/brilliance.svg",
+    "is_popular": false
+  },
+  {
+    "id": "fb8465ab-3382-52cf-9618-49fda62627f7",
+    "name": "Buick",
+    "slug": "buick",
+    "catalog_name": "BUICK",
+    "logo_url": "/images/brands/buick.svg",
+    "is_popular": false
+  },
+  {
+    "id": "39169ed5-170c-509c-9d7a-7cedbae9217f",
+    "name": "Byd",
+    "slug": "byd",
+    "catalog_name": "BYD",
+    "logo_url": "/images/brands/byd.svg",
+    "is_popular": false
+  },
+  {
+    "id": "cd8b805b-66b4-5686-9426-bcc7edcc360f",
+    "name": "Cadillac",
+    "slug": "cadillac",
+    "catalog_name": "CADILLAC",
+    "logo_url": "/images/brands/cadillac.svg",
+    "is_popular": false
+  },
+  {
+    "id": "1ee3d078-668e-5693-90c4-48c0f1feb2c8",
+    "name": "Changan",
+    "slug": "changan",
+    "catalog_name": "CHANGAN",
+    "logo_url": "/images/brands/changan.svg",
+    "is_popular": false
+  },
+  {
+    "id": "a7ce8d58-8d86-54c1-a5dc-0fb793a4aea1",
+    "name": "Chery",
+    "slug": "chery",
+    "catalog_name": "CHERY",
+    "logo_url": "/images/brands/chery.svg",
+    "is_popular": false
+  },
+  {
+    "id": "51e441d5-3089-50f4-80de-83cb79cb40bf",
+    "name": "Chevrolet",
+    "slug": "chevrolet",
+    "catalog_name": "CHEVROLET",
+    "logo_url": "/images/brands/chevrolet.svg",
+    "is_popular": false
+  },
+  {
+    "id": "8e256d01-41ec-562c-9c28-d3e1e745d03b",
+    "name": "Chevrolet (Daewoo)",
+    "slug": "chevrolet-daewoo",
+    "catalog_name": "CHEVROLET EUROPE / DAEWOO (GM)",
+    "logo_url": "/images/brands/chevrolet-daewoo.svg",
+    "is_popular": false
+  },
+  {
+    "id": "b0e8129f-e362-5276-90bf-202cb17d549f",
+    "name": "Chrysler",
+    "slug": "chrysler",
+    "catalog_name": "CHRYSLER",
+    "logo_url": "/images/brands/chrysler.svg",
+    "is_popular": false
+  },
+  {
+    "id": "1ff46a03-0fab-5ae3-89fb-e9cb89d0e823",
+    "name": "Citroën",
+    "slug": "citro-n",
+    "catalog_name": "CITROEN",
+    "logo_url": "/images/brands/citro-n.svg",
+    "is_popular": false
+  },
+  {
+    "id": "ae2d9c27-a6d1-5c3c-970a-3bab37f524c8",
+    "name": "Cupra",
+    "slug": "cupra",
+    "catalog_name": "CUPRA",
+    "logo_url": "/images/brands/cupra.svg",
+    "is_popular": false
+  },
+  {
+    "id": "ec0c1061-9b71-5aa3-8d9a-e3d8d24fae8b",
+    "name": "Dacia (Renault Group)",
+    "slug": "dacia-renault-group",
+    "catalog_name": "DACIA (RENAULT GROUP)",
+    "logo_url": "/images/brands/dacia-renault-group.svg",
+    "is_popular": false
+  },
+  {
+    "id": "fdfe4f85-b443-5c43-b030-cdae3eb845f6",
+    "name": "Daihatsu",
+    "slug": "daihatsu",
+    "catalog_name": "DAIHATSU",
+    "logo_url": "/images/brands/daihatsu.svg",
+    "is_popular": false
+  },
+  {
+    "id": "c2fee0e2-1f37-531a-9d9d-107e4da03725",
+    "name": "Datsun",
+    "slug": "datsun",
+    "catalog_name": "DATSUN",
+    "logo_url": "/images/brands/datsun.svg",
+    "is_popular": false
+  },
+  {
+    "id": "d3e217d7-5883-5d7f-aade-5d1b38ee78ef",
+    "name": "Derways",
+    "slug": "derways",
+    "catalog_name": "DERWAYS",
+    "logo_url": "/images/brands/derways.svg",
+    "is_popular": false
+  },
+  {
+    "id": "c56ba09c-6291-5884-932d-ea08991a7d3b",
+    "name": "Dodge",
+    "slug": "dodge",
+    "catalog_name": "DODGE",
+    "logo_url": "/images/brands/dodge.svg",
+    "is_popular": false
+  },
+  {
+    "id": "f8b5b6ff-97ee-5f9b-8886-832dfd56e4bb",
+    "name": "Ds Automobiles",
+    "slug": "ds-automobiles",
+    "catalog_name": "DS AUTOMOBILES",
+    "logo_url": "/images/brands/ds-automobiles.svg",
+    "is_popular": false
+  },
+  {
+    "id": "624f66d9-5909-520c-88c6-b15d30657e53",
+    "name": "Fiat",
+    "slug": "fiat",
+    "catalog_name": "FIAT",
+    "logo_url": "/images/brands/fiat.svg",
+    "is_popular": true
+  },
+  {
+    "id": "97a9195f-b904-5b25-a6ed-fd6c6756ad74",
+    "name": "Ford",
+    "slug": "ford",
+    "catalog_name": "FORD",
+    "logo_url": "/images/brands/ford.svg",
+    "is_popular": true
+  },
+  {
+    "id": "96d55ecb-d70a-5bb9-b16b-3339ad25c897",
+    "name": "Geely",
+    "slug": "geely",
+    "catalog_name": "GEELY",
+    "logo_url": "/images/brands/geely.svg",
+    "is_popular": false
+  },
+  {
+    "id": "c0700245-9df1-53ec-898d-5e55190a3b1c",
+    "name": "General Motors",
+    "slug": "general-motors",
+    "catalog_name": "GENERAL MOTORS",
+    "logo_url": "/images/brands/general-motors.svg",
+    "is_popular": false
+  },
+  {
+    "id": "532b95cf-f8b9-58bb-9d48-0f082101bd32",
+    "name": "Genesis",
+    "slug": "genesis",
+    "catalog_name": "GENESIS",
+    "logo_url": "/images/brands/genesis.svg",
+    "is_popular": false
+  },
+  {
+    "id": "c7a4efb8-1ec9-5e27-9089-cda9ce97b6fd",
+    "name": "Great Wall",
+    "slug": "great-wall",
+    "catalog_name": "GREAT WALL",
+    "logo_url": "/images/brands/great-wall.svg",
+    "is_popular": false
+  },
+  {
+    "id": "e73e05aa-c91b-55c0-a9cf-a09316281209",
+    "name": "Grecav",
+    "slug": "grecav",
+    "catalog_name": "GRECAV",
+    "logo_url": "/images/brands/grecav.svg",
+    "is_popular": false
+  },
+  {
+    "id": "069dcb88-aa8f-5f43-ac00-890921f62f0d",
+    "name": "Haval",
+    "slug": "haval",
+    "catalog_name": "HAVAL",
+    "logo_url": "/images/brands/haval.svg",
+    "is_popular": false
+  },
+  {
+    "id": "310a0c3e-bca3-50a0-aaf7-b9e0c1673d9c",
+    "name": "Honda",
+    "slug": "honda",
+    "catalog_name": "HONDA",
+    "logo_url": "/images/brands/honda.svg",
+    "is_popular": false
+  },
+  {
+    "id": "f310ebc9-4329-5168-a526-932dbda7e4e9",
+    "name": "Hyundai",
+    "slug": "hyundai",
+    "catalog_name": "HYUNDAI",
+    "logo_url": "/images/brands/hyundai.svg",
+    "is_popular": false
+  },
+  {
+    "id": "ca3c2ddc-1891-5c5b-b58a-c8f436b73e5a",
+    "name": "Infiniti",
+    "slug": "infiniti",
+    "catalog_name": "INFINITI",
+    "logo_url": "/images/brands/infiniti.svg",
+    "is_popular": false
+  },
+  {
+    "id": "6fce2d1b-d627-51ce-8da0-453f260f7990",
+    "name": "Isuzu",
+    "slug": "isuzu",
+    "catalog_name": "ISUZU",
+    "logo_url": "/images/brands/isuzu.svg",
+    "is_popular": false
+  },
+  {
+    "id": "2f31e37b-f323-561f-adfb-5f8f0dd03222",
+    "name": "Iveco",
+    "slug": "iveco",
+    "catalog_name": "IVECO",
+    "logo_url": "/images/brands/iveco.svg",
+    "is_popular": false
+  },
+  {
+    "id": "105a5b51-43d3-5c26-bc8b-6c31c2c7a675",
+    "name": "Izh",
+    "slug": "izh",
+    "catalog_name": "IZH",
+    "logo_url": "/images/brands/izh.svg",
+    "is_popular": false
+  },
+  {
+    "id": "552365f5-7651-5200-b85d-60156580f5c7",
+    "name": "Jac",
+    "slug": "jac",
+    "catalog_name": "JAC",
+    "logo_url": "/images/brands/jac.svg",
+    "is_popular": false
+  },
+  {
+    "id": "2aeb450a-493e-59de-bf31-cdadf3a0727f",
+    "name": "Jaguar",
+    "slug": "jaguar",
+    "catalog_name": "JAGUAR",
+    "logo_url": "/images/brands/jaguar.svg",
+    "is_popular": false
+  },
+  {
+    "id": "45803723-bd32-5fdc-bda2-413b9283637a",
+    "name": "Jeep",
+    "slug": "jeep",
+    "catalog_name": "JEEP",
+    "logo_url": "/images/brands/jeep.svg",
+    "is_popular": false
+  },
+  {
+    "id": "bcd2923c-b56b-5add-b5c0-2d2d020ff456",
+    "name": "Kia",
+    "slug": "kia",
+    "catalog_name": "KIA MOTORS",
+    "logo_url": "/images/brands/kia.svg",
+    "is_popular": false
+  },
+  {
+    "id": "828ab51a-5740-5f8e-a891-c40d0cf1228b",
+    "name": "Ktm",
+    "slug": "ktm",
+    "catalog_name": "KTM",
+    "logo_url": "/images/brands/ktm.svg",
+    "is_popular": false
+  },
+  {
+    "id": "3a80dade-6a09-5c04-900b-65720a71eeb8",
+    "name": "Lada (Shiguli)",
+    "slug": "lada-shiguli",
+    "catalog_name": "LADA (SHIGULI)",
+    "logo_url": "/images/brands/lada-shiguli.svg",
+    "is_popular": false
+  },
+  {
+    "id": "2605fead-7664-58ae-90f9-c7cdb6762131",
+    "name": "Lamborghini Automobili",
+    "slug": "lamborghini-automobili",
+    "catalog_name": "LAMBORGHINI AUTOMOBILI",
+    "logo_url": "/images/brands/lamborghini-automobili.svg",
+    "is_popular": false
+  },
+  {
+    "id": "59227d0a-43d7-5591-9ade-bfd2f726d1e2",
+    "name": "Lancia (Lancia Autobianchi)",
+    "slug": "lancia-lancia-autobianchi",
+    "catalog_name": "LANCIA (LANCIA AUTOBIANCHI)",
+    "logo_url": "/images/brands/lancia-lancia-autobianchi.svg",
+    "is_popular": false
+  },
+  {
+    "id": "397af7f7-6f98-53c7-8f0d-11bd373d6c93",
+    "name": "Land Rover",
+    "slug": "land-rover",
+    "catalog_name": "LAND ROVER",
+    "logo_url": "/images/brands/land-rover.svg",
+    "is_popular": false
+  },
+  {
+    "id": "cdcbbe46-2c11-52fe-b14c-751c0fd9ae3c",
+    "name": "Ldv Limited",
+    "slug": "ldv-limited",
+    "catalog_name": "LDV LIMITED",
+    "logo_url": "/images/brands/ldv-limited.svg",
+    "is_popular": false
+  },
+  {
+    "id": "570f0f8f-3aec-5908-90ae-aa8602775e42",
+    "name": "Lexus",
+    "slug": "lexus",
+    "catalog_name": "LEXUS",
+    "logo_url": "/images/brands/lexus.svg",
+    "is_popular": false
+  },
+  {
+    "id": "a13823d8-0fb3-551e-b0e4-4a5de9a32166",
+    "name": "Ligier Automobiles",
+    "slug": "ligier-automobiles",
+    "catalog_name": "LIGIER AUTOMOBILES",
+    "logo_url": "/images/brands/ligier-automobiles.svg",
+    "is_popular": false
+  },
+  {
+    "id": "f6037fe6-7d1b-5ecd-821c-8778ce664613",
+    "name": "London Taxi International",
+    "slug": "london-taxi-international",
+    "catalog_name": "LONDON TAXI INTERNATIONAL",
+    "logo_url": "/images/brands/london-taxi-international.svg",
+    "is_popular": false
+  },
+  {
+    "id": "5cd1a50d-6ea8-57e4-95f8-0946c28eba77",
+    "name": "Lotus",
+    "slug": "lotus",
+    "catalog_name": "LOTUS",
+    "logo_url": "/images/brands/lotus.svg",
+    "is_popular": false
+  },
+  {
+    "id": "44a75e42-1447-53a9-8e61-bce7d60f51c3",
+    "name": "Maserati",
+    "slug": "maserati",
+    "catalog_name": "MASERATI",
+    "logo_url": "/images/brands/maserati.svg",
+    "is_popular": false
+  },
+  {
+    "id": "732eebec-e3e6-5ced-a160-2773c80370b3",
+    "name": "Mazda",
+    "slug": "mazda",
+    "catalog_name": "MAZDA",
+    "logo_url": "/images/brands/mazda.svg",
+    "is_popular": false
+  },
+  {
+    "id": "34002153-6992-5aa1-a51b-87d8d2c38af9",
+    "name": "Mega (Aixam-Mega France)",
+    "slug": "mega-aixam-mega-france",
+    "catalog_name": "MEGA (AIXAM-MEGA FRANCE)",
+    "logo_url": "/images/brands/mega-aixam-mega-france.svg",
+    "is_popular": false
+  },
+  {
+    "id": "079347ad-6943-5820-8b5d-1b4782e375b4",
+    "name": "Mercedes-Benz",
+    "slug": "mercedes-benz",
+    "catalog_name": "MERCEDES-BENZ",
+    "logo_url": "/images/brands/mercedes-benz.svg",
+    "is_popular": true
+  },
+  {
+    "id": "31e43fe1-ea6c-565b-baa9-63734f3ca671",
+    "name": "Mg (Saic)",
+    "slug": "mg-saic",
+    "catalog_name": "MG (SAIC)",
+    "logo_url": "/images/brands/mg-saic.svg",
+    "is_popular": false
+  },
+  {
+    "id": "e3dcf2f0-ab07-5c71-8f13-5052de82a256",
+    "name": "Microcar (Beneteau Group)",
+    "slug": "microcar-beneteau-group",
+    "catalog_name": "MICROCAR (BENETEAU GROUP)",
+    "logo_url": "/images/brands/microcar-beneteau-group.svg",
+    "is_popular": false
+  },
+  {
+    "id": "4329b4cc-a7cc-5e41-91a0-a85e521198fb",
+    "name": "Mini (Bmw Group)",
+    "slug": "mini-bmw-group",
+    "catalog_name": "MINI (BMW GROUP)",
+    "logo_url": "/images/brands/mini-bmw-group.svg",
+    "is_popular": false
+  },
+  {
+    "id": "96ac3e49-6736-5ed1-b405-61d959a6e9be",
+    "name": "Mitsubishi",
+    "slug": "mitsubishi",
+    "catalog_name": "MITSUBISHI",
+    "logo_url": "/images/brands/mitsubishi.svg",
+    "is_popular": false
+  },
+  {
+    "id": "a78bf1a2-cc12-50e9-ba2c-369e7d5bc0f4",
+    "name": "Morgan",
+    "slug": "morgan",
+    "catalog_name": "MORGAN",
+    "logo_url": "/images/brands/morgan.svg",
+    "is_popular": false
+  },
+  {
+    "id": "ffead4e3-366f-5e93-abf0-23665ef8a2ed",
+    "name": "Nissan",
+    "slug": "nissan",
+    "catalog_name": "NISSAN",
+    "logo_url": "/images/brands/nissan.svg",
+    "is_popular": false
+  },
+  {
+    "id": "879e30e2-2477-5c68-96b9-92977c4aa6c1",
+    "name": "Opel",
+    "slug": "opel",
+    "catalog_name": "OPEL",
+    "logo_url": "/images/brands/opel.svg",
+    "is_popular": false
+  },
+  {
+    "id": "6b1ba411-6c06-5097-bca9-a518ca94ff6e",
+    "name": "Peugeot",
+    "slug": "peugeot",
+    "catalog_name": "PEUGEOT",
+    "logo_url": "/images/brands/peugeot.svg",
+    "is_popular": false
+  },
+  {
+    "id": "8a5ae7e8-56de-50dd-ac6c-b108b9e2b078",
+    "name": "Piaggio / Vespa",
+    "slug": "piaggio-vespa",
+    "catalog_name": "PIAGGIO / VESPA",
+    "logo_url": "/images/brands/piaggio-vespa.svg",
+    "is_popular": false
+  },
+  {
+    "id": "0c26cfca-b895-5810-9be3-6124e3f1a769",
+    "name": "Pontiac",
+    "slug": "pontiac",
+    "catalog_name": "PONTIAC",
+    "logo_url": "/images/brands/pontiac.svg",
+    "is_popular": false
+  },
+  {
+    "id": "68bca9bd-a6fe-5b18-8f50-4baac9a2167b",
+    "name": "Porsche",
+    "slug": "porsche",
+    "catalog_name": "PORSCHE",
+    "logo_url": "/images/brands/porsche.svg",
+    "is_popular": false
+  },
+  {
+    "id": "98e7a5e1-e341-5700-8daa-581bdaf37482",
+    "name": "Proton",
+    "slug": "proton",
+    "catalog_name": "PROTON",
+    "logo_url": "/images/brands/proton.svg",
+    "is_popular": false
+  },
+  {
+    "id": "28844c26-a209-5cf9-9ac9-55c3785383a1",
+    "name": "Ravon",
+    "slug": "ravon",
+    "catalog_name": "RAVON",
+    "logo_url": "/images/brands/ravon.svg",
+    "is_popular": false
+  },
+  {
+    "id": "9c75d105-d210-5804-9a5a-44a505dba058",
+    "name": "Renault",
+    "slug": "renault",
+    "catalog_name": "RENAULT",
+    "logo_url": "/images/brands/renault.svg",
+    "is_popular": true
+  },
+  {
+    "id": "1c29a0b9-846f-547f-8caf-4614e77451fc",
+    "name": "Rolls-Royce",
+    "slug": "rolls-royce",
+    "catalog_name": "ROLLS-ROYCE",
+    "logo_url": "/images/brands/rolls-royce.svg",
+    "is_popular": false
+  },
+  {
+    "id": "ae900970-b708-59c9-832b-1aea65437676",
+    "name": "Rover (Mg Rover Group Ltd)",
+    "slug": "rover-mg-rover-group-ltd",
+    "catalog_name": "ROVER (MG ROVER GROUP LTD)",
+    "logo_url": "/images/brands/rover-mg-rover-group-ltd.svg",
+    "is_popular": false
+  },
+  {
+    "id": "4c0fde64-fa98-503c-b2c6-f120f5ba7a54",
+    "name": "Saab",
+    "slug": "saab",
+    "catalog_name": "SAAB",
+    "logo_url": "/images/brands/saab.svg",
+    "is_popular": false
+  },
+  {
+    "id": "8695e1c6-afb9-5198-a5a7-d91227282036",
+    "name": "Santana Motor",
+    "slug": "santana-motor",
+    "catalog_name": "SANTANA MOTOR",
+    "logo_url": "/images/brands/santana-motor.svg",
+    "is_popular": false
+  },
+  {
+    "id": "d9a0204d-bc89-5d51-9cd0-4b6819a03770",
+    "name": "Seat",
+    "slug": "seat",
+    "catalog_name": "SEAT",
+    "logo_url": "/images/brands/seat.svg",
+    "is_popular": false
+  },
+  {
+    "id": "b174e4bc-48c1-589a-854c-d5d5aeb97299",
+    "name": "Skoda",
+    "slug": "skoda",
+    "catalog_name": "SKODA",
+    "logo_url": "/images/brands/skoda.svg",
+    "is_popular": false
+  },
+  {
+    "id": "64f8fa43-e66f-5db8-b0ec-6bc46c0d7c9e",
+    "name": "Smart (Daimler Ag)",
+    "slug": "smart-daimler-ag",
+    "catalog_name": "SMART (DAIMLER AG)",
+    "logo_url": "/images/brands/smart-daimler-ag.svg",
+    "is_popular": false
+  },
+  {
+    "id": "99f997ca-08fb-553a-af6e-9cbb8755e434",
+    "name": "Ssangyong",
+    "slug": "ssangyong",
+    "catalog_name": "SSANGYONG",
+    "logo_url": "/images/brands/ssangyong.svg",
+    "is_popular": false
+  },
+  {
+    "id": "c766eaea-9218-50c3-97fa-b11ee964751d",
+    "name": "Subaru",
+    "slug": "subaru",
+    "catalog_name": "SUBARU",
+    "logo_url": "/images/brands/subaru.svg",
+    "is_popular": false
+  },
+  {
+    "id": "86fc1416-404a-5f6a-a58c-629ad7c82ec1",
+    "name": "Suzuki",
+    "slug": "suzuki",
+    "catalog_name": "SUZUKI",
+    "logo_url": "/images/brands/suzuki.svg",
+    "is_popular": false
+  },
+  {
+    "id": "3f914a9d-326b-59b7-bf19-c8bfb7b3c82c",
+    "name": "Tata Motors",
+    "slug": "tata-motors",
+    "catalog_name": "TATA MOTORS",
+    "logo_url": "/images/brands/tata-motors.svg",
+    "is_popular": false
+  },
+  {
+    "id": "f56c15da-4440-5a2c-9c0f-91c0643661ce",
+    "name": "Toyota",
+    "slug": "toyota",
+    "catalog_name": "TOYOTA",
+    "logo_url": "/images/brands/toyota.svg",
+    "is_popular": false
+  },
+  {
+    "id": "c2b5c5da-fe73-5abd-9aa7-57099e668cf8",
+    "name": "Uaz",
+    "slug": "uaz",
+    "catalog_name": "UAZ",
+    "logo_url": "/images/brands/uaz.svg",
+    "is_popular": false
+  },
+  {
+    "id": "a3d44514-5804-5572-8fe3-f7a479d1ac80",
+    "name": "Uz-Daewoo",
+    "slug": "uz-daewoo",
+    "catalog_name": "UZ-DAEWOO",
+    "logo_url": "/images/brands/uz-daewoo.svg",
+    "is_popular": false
+  },
+  {
+    "id": "c7e006ea-f0ab-560a-8a3f-8413111f16fb",
+    "name": "Vauxhall",
+    "slug": "vauxhall",
+    "catalog_name": "VAUXHALL",
+    "logo_url": "/images/brands/vauxhall.svg",
+    "is_popular": false
+  },
+  {
+    "id": "cb049933-e904-50b3-97e1-c0d35c63a69d",
+    "name": "Vauxhall-Bedford (Lcv)",
+    "slug": "vauxhall-bedford-lcv",
+    "catalog_name": "VAUXHALL-BEDFORD (LCV)",
+    "logo_url": "/images/brands/vauxhall-bedford-lcv.svg",
+    "is_popular": false
+  },
+  {
+    "id": "cd0ae4d4-e6a6-5ee2-9c39-d9968d4f3f48",
+    "name": "Volga / Gaz",
+    "slug": "volga-gaz",
+    "catalog_name": "VOLGA / GAZ",
+    "logo_url": "/images/brands/volga-gaz.svg",
+    "is_popular": false
+  },
+  {
+    "id": "e8a0d8e9-67b1-5d3f-814e-9f1d00bd84e5",
+    "name": "Volvo",
+    "slug": "volvo",
+    "catalog_name": "VOLVO CARS",
+    "logo_url": "/images/brands/volvo.svg",
+    "is_popular": false
+  },
+  {
+    "id": "fdcee892-daf6-5469-8a82-826daf599d3b",
+    "name": "Volkswagen",
+    "slug": "volkswagen",
+    "catalog_name": "VW (VOLKSWAGEN)",
+    "logo_url": "/images/brands/volkswagen.svg",
+    "is_popular": true
+  },
+  {
+    "id": "897d9118-821a-56c7-abb1-34e8e46e46f5",
+    "name": "Wiesmann",
+    "slug": "wiesmann",
+    "catalog_name": "WIESMANN",
+    "logo_url": "/images/brands/wiesmann.svg",
+    "is_popular": false
+  },
+  {
+    "id": "0c9bc5b7-73de-5bbb-ae1c-4dda064deabd",
+    "name": "Zastava",
+    "slug": "zastava",
+    "catalog_name": "ZASTAVA",
+    "logo_url": "/images/brands/zastava.svg",
+    "is_popular": false
+  },
+  {
+    "id": "f09c2019-21ec-5b0f-ac09-a8820b10be1a",
+    "name": "Zaz",
+    "slug": "zaz",
+    "catalog_name": "ZAZ",
+    "logo_url": "/images/brands/zaz.svg",
+    "is_popular": false
+  },
+  {
+    "id": "0e060c09-e86c-5f57-8fce-1689f565da42",
+    "name": "Zinoro",
+    "slug": "zinoro",
+    "catalog_name": "ZINORO",
+    "logo_url": "/images/brands/zinoro.svg",
+    "is_popular": false
+  }
+]
